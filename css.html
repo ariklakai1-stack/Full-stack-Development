@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="CSS Styling Guide - Learn how to design and beautify web pages."/>
+    <meta name="keywords" content="CSS, Web Design, Styling, Layouts, Responsive">
+    <meta name="author" content="Your Name">
+    <meta name="copyright" content="Copyright © 2025" />
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.PNG" type="image/x-icon">
+    <title>CSS - Portfolio</title>
+  </head>
+<body style="background:#fdfdfd;">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark" style="background:#9d174d;">
+  <div class="container-fluid">
+    <a class="navbar-brand fs-4 fw-bold text-light" href="#">
+      <img src="assets/images/logo.PNG" alt="" width="65px" class="rounded-circle border border-light">
+      MyPortfolio
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link active" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="js.html">JavaScript</a></li>
+        <li class="nav-item"><a class="nav-link" href="bs.html">Bootstrap</a></li>
+      </ul>
+      <form class="d-flex">
+        <a class="btn btn-outline-light me-2" href="#">Login</a>
+        <a class="btn btn-outline-light" href="#">Register</a>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="container-fluid py-5 text-light text-center" style="margin-top:80px;background:#be123c;">
+  <h1 class="display-4 fw-bold">Mastering CSS</h1>
+  <p class="lead">Design Beautiful Websites with Cascading Style Sheets</p>
+</div>
+
+<!-- Content -->
+<div class="container py-5">
+  <div class="row g-4">
+    <div class="col-md-6">
+      <div class="card border-0 shadow-lg p-4 h-100">
+        <h3 class="fw-bold text-primary"><i class="fas fa-palette me-2"></i> Styling Basics</h3>
+        <p>CSS controls colors, fonts, and backgrounds, making your site visually appealing. You can style individual elements or entire layouts with simple rules.</p>
+        <ul>
+          <li>Change colors and fonts</li>
+          <li>Customize backgrounds</li>
+          <li>Apply borders and spacing</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card border-0 shadow-lg p-4 h-100">
+        <h3 class="fw-bold text-success"><i class="fas fa-layer-group me-2"></i> Layouts & Grids</h3>
+        <p>With CSS Flexbox and Grid, you can build responsive layouts that adapt to any screen size without needing complex code.</p>
+        <ul>
+          <li>Flexbox for alignment</li>
+          <li>Grid for structured layouts</li>
+          <li>Media queries for responsiveness</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="text-center text-light pt-5" style="background:#111827;">
+  <div class="container pb-4">
+    <div class="row justify-content-center mb-3">
+      <div class="col-md-2"><a href="index.html" class="text-light">Home</a></div>
+      <div class="col-md-2"><a href="fullstack.html" class="text-light">Full Stack</a></div>
+      <div class="col-md-2"><a href="css.html" class="text-light">CSS</a></div>
+      <div class="col-md-2"><a href="bs.html" class="text-light">Bootstrap</a></div>
+      <div class="col-md-2"><a href="js.html" class="text-light">JavaScript</a></div>
+    </div>
+    <hr class="bg-light w-50 mx-auto">
+    <p>All &copy; rights reserved @ 2025 | Styled with ❤️ using CSS</p>
+    <div>
+      <a href="#"><i class="fab fa-facebook fa-lg mx-2 text-light"></i></a>
+      <a href="#"><i class="fab fa-twitter fa-lg mx-2 text-light"></i></a>
+      <a href="#"><i class="fab fa-linkedin fa-lg mx-2 text-light"></i></a>
+      <a href="#"><i class="fab fa-instagram fa-lg mx-2 text-light"></i></a>
+      <a href="https://wa.me/9779846164663"><i class="fab fa-whatsapp fa-lg mx-2 text-light"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to Top -->
+<div class="top-move" id="move-top">
+  <a href="#"><i class="fa fa-angle-up"></i></a>
+</div>
+
+<style>
+.top-move {
+    position: fixed;
+    right: 15px;
+    bottom: 45px;
+    background:#be123c;
+    border-radius: 50%;
+    height: 55px;
+    width: 55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:100;
+}
+.top-move a { color:white; font-size:2rem; }
+</style>
+
+<!-- JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script>
+$(window).scroll(function() {
+  $('#move-top')[$(window).scrollTop() <= 150 ? 'addClass' : 'removeClass']('d-none');
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
